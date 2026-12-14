@@ -38,7 +38,7 @@ The dashboard provides insights into patient demographics, admission trends, dis
 ## Business Recommendations
 - Strengthen monitoring and management strategies for chronic diseases.
 - Improve preventive healthcare programs for infectious diseases.
-- Use age-group analysis to develop targeted healthcare interventions.
+- Use age group analysis to develop targeted healthcare interventions.
 - Monitor admission trends to improve hospital staffing and resource allocation.
 - Regularly review diagnosis patterns to support healthcare planning and service delivery.
 
