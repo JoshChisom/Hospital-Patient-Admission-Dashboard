@@ -42,15 +42,12 @@ The dashboard provides insights into patient demographics, admission trends, dis
 - Monitor admission trends to improve hospital staffing and resource allocation.
 - Regularly review diagnosis patterns to support healthcare planning and service delivery.
 
-## Tools & Skills Demonstrated
-- Data Analytics
-- Data Visualization
-- Dashboard Development
-- Healthcare Analytics
-- KPI Monitoring
-- Trend Analysis
-- Demographic Analysis
-- Business Intelligence
+## Tools and Technologies
+- **Microsoft Excel:** Data cleaning, data preparation, and preliminary analysis.
+- **SQL:** Data Transformation, Data Preparation, Data extraction, querying, aggregation, and analysis.
+- **Tableau:** Interactive dashboard development and data visualization.
+- **Data Analytics:** Patient admission analysis, demographic analysis, diagnosis analysis, and hospital operational performance monitoring.
+- **Data Visualization:** KPI cards, bar charts, line charts, and demographic distribution charts.
 
 ## Project Deliverable
 An interactive hospital patient admission dashboard covering 2021–2024, designed to transform healthcare records into meaningful insights for better operational and strategic decision-making.
