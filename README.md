@@ -44,8 +44,8 @@ The dashboard provides insights into patient demographics, admission trends, dis
 
 ## Tools and Technologies
 - **Microsoft Excel:** Data cleaning, data preparation, and preliminary analysis.
-- **SQL:** Data Transformation, Data Preparation, Data extraction, querying, aggregation, and analysis.
-- **Tableau:** Interactive dashboard development and data visualization.
+- **Microsoft Power BI:** Interactive dashboard development and data visualization.
+- **Power Query:** Querying, Data transformation and data preparation.
 - **Data Analytics:** Patient admission analysis, demographic analysis, diagnosis analysis, and hospital operational performance monitoring.
 - **Data Visualization:** KPI cards, bar charts, line charts, and demographic distribution charts.
 
